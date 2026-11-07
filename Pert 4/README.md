@@ -6,7 +6,11 @@
 | **NPM** | 4525210080 |
 | **Kelas** | A |
 | **Mata Kuliah** | Pemrograman Berbasis Objek (PBO) |
-| **Pertemuan** | 4 - Inheretence |
+<<<<<<< HEAD
+| **Pertemuan** | 4 - Inheritence |
+=======
+| **Pertemuan** | 4 - Inheritence |
+>>>>>>> 5e6c141af891beef3c71942b9a2a78e5118b9fa9
 | **Tanggal** | 17 September 2026 |
 
 ---
@@ -81,4 +85,8 @@
 
 # 2. Kesimpulan
 
+<<<<<<< HEAD
 > [class pegawai merupakan class induk untuk class lainnya melalui inheretence (class pegawai(nama anak class) extends Pegawai)]
+=======
+> [class pegawai merupakan class induk untuk class lainnya melalui inheritence (class pegawai(nama anak class) extends Pegawai)]
+>>>>>>> 5e6c141af891beef3c71942b9a2a78e5118b9fa9
